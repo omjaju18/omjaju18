@@ -169,3 +169,5 @@ Alongside my day-to-day SRE work, I help mid-career DevOps/SRE engineers get pos
 ---
 
 *"Building reliable systems is not about never failing—it's about understanding failures and preventing them from happening twice."* 🚀
+
+I help DevOps and SRE engineers with resumes, LinkedIn profiles and interview prep at [omjaju.com](https://omjaju.com/). Free: [LinkedIn headline checker](https://omjaju.com/linkedin-headline-checker/) and [DevOps and SRE interview questions](https://store.omjaju.com/interview-questions/).
