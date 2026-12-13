@@ -135,7 +135,7 @@ Built and containerized a multi-tier web application using Docker Compose with p
 
 Alongside my day-to-day SRE work, I help mid-career DevOps/SRE engineers get positioned properly on paper — resume + LinkedIn audits, 1:1 career calls, and interview prep guides built from real interview patterns.
 
-🔗 [debugmycareer.netlify.app](https://debugmycareer.netlify.app/)
+🔗 [omjaju.com](https://omjaju.com/)
 
 ---
 
