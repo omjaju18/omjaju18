@@ -1,173 +1,122 @@
-<h1 align="center">Hey Everyone 👋! I'm Om Jaju</h1>
-
-<h3 align="center">
-  Site Reliability Engineer @ Techdome | Kubernetes · Terraform · Azure
-  <br/>
-  Building reliable, scalable, and automated production systems
-</h3>
-
-<br/>
-
-<img align="right" alt="Coding" width="350" src="https://raw.githubusercontent.com/omjaju18/omjaju18/main/Github%20Profile.png">
-
-## 🚀 About Me
-
-I'm the **first dedicated Site Reliability Engineer at Techdome**, building the observability and incident response practice from scratch for a healthcare platform on Azure — dashboards, alerting, runbooks, and on-call. Before this, I spent a year at **Morgan Stanley** owning observability and incident response across large-scale financial infrastructure.
-
-**Recent Impact (Techdome):**
-- 💰 Led a subscription-wide Azure cost audit across **692 resources**, delivering **$2,572+/month** in confirmed savings
-- 📉 Cut PostgreSQL log ingestion cost by **97%** through root-cause KQL investigation
-- 🏗️ Led a Terraform-based Azure tenant migration (**500+ resources**) separating infrastructure into isolated, per-service subscriptions
-- 🔔 Automated on-call end-to-end — Azure alerts wired into ticket creation, status updates, and closure with zero manual steps
-
-**Before this (Morgan Stanley):**
-- 📈 Scaled monitoring coverage from **30% to 99%** across **7,560+** production systems
-- 🔧 Permanently resolved **120+** recurring production incidents through root cause analysis
-- 📋 Authored **79+** SOPs and incident playbooks, standardizing incident response
-- ⏱️ Cut incident resolution time by **60%+**
-
----
-
-## 🎯 What I Do
-
-- **Site Reliability Engineering (SRE):** Production reliability, incident management, observability
-- **Cloud Infrastructure:** Azure and AWS infrastructure design, cost optimization, multi-account governance
-- **Infrastructure as Code (IaC):** Terraform for cloud provisioning and state management
-- **CI/CD & GitOps:** Designing end-to-end deployment pipelines using Jenkins, GitHub Actions, and ArgoCD
-- **Container Orchestration:** Kubernetes deployments, Helm charts, service mesh patterns
-- **Observability:** Building monitoring stacks with Prometheus, Grafana, Azure Application Insights, and alerting strategies
-- **Automation:** Python scripting for operational workflows and reliability improvements
-
----
-
-## 💻 Tech Stack
-
-<p align="left">
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="Kubernetes" width="50" height="50"/>
-  </a>
-  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="50" height="50"/>
-  </a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="50" height="50"/>
-  </a>
-  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="Terraform" width="50" height="50"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="50" height="50"/>
-  </a>
-  <a href="https://www.jenkins.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="50" height="50"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="50" height="50"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="50" height="50"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-  </a>
+<p align="center">
+  <a href="https://omjaju.com/"><img src="assets/header.png" width="100%" alt="Om Jaju, DevOps and Site Reliability Engineer and Career Coach"/></a>
 </p>
 
-**Core Skills:** Kubernetes | Azure | AWS | Terraform | CI/CD Pipelines | Docker | Jenkins | ArgoCD | GitOps | Python | Linux | Bash | Prometheus | Grafana | Git
-
----
-
-## 🛠️ Featured Projects
-
-### **Production-Grade CI/CD Pipeline: Jenkins → SonarQube → ArgoCD**
-Engineered an end-to-end CI/CD pipeline for Java Spring Boot applications with automated quality gates, containerization, and GitOps-based Kubernetes deployments.
-- **Tech:** Jenkins, Maven, SonarQube, Docker, ArgoCD, Kubernetes
-- **Impact:** Automated quality gates, fully auditable deployment history, production-ready
-- 🔗 [View Project](https://github.com/omjaju18/Ultimate_CICD_Project)
-
-### **GitOps-Based Deployment Automation using GitHub Actions & Argo CD**
-Built a fully automated deployment pipeline where code changes trigger container builds and Kubernetes deployments without manual intervention.
-- **Tech:** GitHub Actions, ArgoCD, Kubernetes, Docker, GitOps
-- **Impact:** Zero-click deployments, faster iteration, GitOps best practices
-- 🔗 [View Project](https://github.com/omjaju18/Flask-App-GitHub-Actions-ArgoCD)
-
-### **Scalable Real-Time Chat Application on Kubernetes**
-Designed and deployed a production-grade chat application (React, Node.js, MySQL) to Kubernetes with proper service routing, configuration management, and data persistence.
-- **Tech:** React, Node.js, MySQL, Kubernetes, Docker, Nginx
-- **Impact:** Full-stack Kubernetes deployment, production-grade reliability patterns
-- 🔗 [View Project](https://github.com/omjaju18/3Tier_Chat_Application)
-
-### **Full-Stack Web Application: Django + MySQL + Nginx (Docker Compose)**
-Built and containerized a multi-tier web application using Docker Compose with proper service orchestration, networking, and data persistence.
-- **Tech:** Django, MySQL, Docker Compose, Nginx, Python
-- **Impact:** Production-ready architecture demonstrating containerization best practices
-- 🔗 View Project — *link needed, see note below*
-
----
-
-## 🎓 Certifications & Training
-
-- **Foundations of SRE (FoS)** — mthree Academy (Feb 2025 – Mar 2025)
-  *Hands-on training covering Linux, MySQL, Docker, Kubernetes, Jenkins, CI/CD automation, and production reliability*
-
-- **Certificate of Professional Excellence** — mthree Academy (Apr 2025)
-
----
-
-## 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=omjaju18&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omjaju18&layout=compact&theme=dark)
-
----
-
-## 💡 What I'm Focused On
-
-- 🔍 **Production Reliability:** Building systems that don't fail, and when they do, recovering quickly
-- 🤖 **Automation:** Eliminating manual toil through thoughtful automation and IaC
-- 📈 **Observability:** Making systems transparent and understandable through monitoring & metrics
-- 🚀 **Modern DevOps:** GitOps, containerization, cloud-native architectures, SRE practices
-- 📚 **Continuous Learning:** Staying updated with DevOps & cloud engineering trends
-
----
-
-## 🎯 Helping Others Get Here Too
-
-Alongside my day-to-day SRE work, I help mid-career DevOps/SRE engineers get positioned properly on paper — resume + LinkedIn audits, 1:1 career calls, and interview prep guides built from real interview patterns.
-
-🔗 [omjaju.com](https://omjaju.com/)
-
----
-
-## 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/omjaju/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="mailto:omjaju03@gmail.com" target="blank">
-    <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail" height="30" width="40" />
-  </a>
+<p align="center">
+  <a href="https://omjaju.com/"><img src="https://img.shields.io/badge/🌐_Website-omjaju.com-0E7C86?style=for-the-badge" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/omjaju"><img src="https://img.shields.io/badge/💼_LinkedIn-omjaju-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://store.omjaju.com/"><img src="https://img.shields.io/badge/📘_Store-Interview_Guides-C2571A?style=for-the-badge" alt="Interview guides store"/></a>
+  <a href="mailto:digitalwithommie@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-Say_hello-475569?style=for-the-badge" alt="Email"/></a>
 </p>
 
----
+## 👋 Hey, I'm Om
 
-## 📫 Get In Touch
+I do two things: I **build and run reliable cloud infrastructure**, and I **help DevOps, SRE and cloud engineers get shortlisted and hired**.
 
-- **Email:** omjaju03@gmail.com
-- **LinkedIn:** [Om Jaju](https://www.linkedin.com/in/omjaju/)
-- **Location:** Hyderabad, Telangana, India
+I started in product support, moved into Site Reliability Engineering at **Morgan Stanley** (via mthree), then led Azure migration, monitoring and cost work at **Techdome**. Along the way I went through **78 interviews at 43 companies in 2.5 months**, received 3 offers, and turned every question into guides that help other engineers.
 
----
+<p align="center">
+  <img src="assets/stats.png" width="100%" alt="90+ clients in 13+ countries, 100+ profiles revamped, 1300+ interview questions, 7,560+ production systems monitored"/>
+</p>
 
-## 🎯 Open To
+## 💼 Experience
 
-- **SRE & DevOps Opportunities** — Organizations focused on reliability, automation, and infrastructure excellence
-- **Collaboration** — Open source projects, technical discussions, knowledge sharing
-- **Mentoring** — Helping others learn DevOps and SRE practices
+### ☁️ Techdome · Site Reliability Engineer I
+*Jul 2026 – Nov 2026*
 
----
+- 🏗️ Led a Terraform-based Azure tenant migration: **500+ resources** across **4 environments**
+- 📊 Built Prometheus and Grafana monitoring with **18 dashboards** and **29 alerts**, and set up on-call
+- 💰 Audited **692 Azure resources**, cut PostgreSQL log costs by **97%** and saved about **$30.8K a year** in total
 
-*"Building reliable systems is not about never failing—it's about understanding failures and preventing them from happening twice."* 🚀
+### 🏦 Morgan Stanley (via mthree) · Site Reliability Engineer
+*Apr 2025 – May 2026*
 
-I help DevOps and SRE engineers with resumes, LinkedIn profiles and interview prep at [omjaju.com](https://omjaju.com/). Free: [LinkedIn headline checker](https://omjaju.com/linkedin-headline-checker/) and [DevOps and SRE interview questions](https://store.omjaju.com/interview-questions/).
+- 📈 Raised monitoring coverage from **30% to 99%** across **7,560+** production systems
+- 🔧 Eliminated **120+** recurring production alerts through root cause analysis
+- ⏱️ Cut incident resolution time by **60%+** by writing **79+** runbooks and SOPs
+
+### 🎧 DarwinBox · Product Specialist (L2/L3 Support)
+*May 2024 – Jan 2025*
+
+- ✅ Resolved **1,000+** production support tickets with triage and root cause analysis
+
+## 🚀 How I can help you
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://omjaju.com/services/resume-rewrite/">Complete Profile Makeover</a></h3>
+      Your resume and LinkedIn rewritten for you, ready to paste and use.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://omjaju.com/services/resume-linkedin-audit/">LinkedIn + Resume Audit</a></h3>
+      A written review of what is costing you shortlists and how to fix it.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📞 <a href="https://omjaju.com/services/consultation-call-45/">Career Deep Dive Call</a></h3>
+      45 minutes, 1:1, on your job search and interviews, with an action plan.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📘 <a href="https://store.omjaju.com/services/devops-interview-guide/">DevOps / SRE Interview Guides</a></h3>
+      1300+ questions with answers, production scenarios and best practices.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 <a href="https://omjaju.com/services/naukri-optimisation/">Naukri Profile Optimisation</a></h3>
+      Headline, summary and skills rewritten for how Indian recruiters search.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://omjaju.com/services/linkedin-banner-photo/">LinkedIn Banner + Photo</a></h3>
+      Three custom banner versions and one professionally edited photo.
+    </td>
+  </tr>
+</table>
+
+🎁 **Free:** [Interview questions by topic](https://store.omjaju.com/interview-questions/) · [LinkedIn headline checker](https://omjaju.com/linkedin-headline-checker/)
+
+## ⭐ What clients say
+
+> "My resume went from getting ignored to actually clearing ATS screening..."
+>
+> **Sruthi Kuppili** · Complete Profile Makeover
+
+> "It gave me a much clearer, more proactive roadmap for this phase of my job search."
+>
+> **Himanshu Shekhar** · Career call
+
+> "The service was definitely worth the amount I paid."
+>
+> **Gary Olmsted** · LinkedIn + Resume Audit and resume rewrite
+
+[Read the full reviews on omjaju.com →](https://omjaju.com/)
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,aws,terraform,kubernetes,docker,githubactions,jenkins,prometheus,grafana,py,bash,linux,git&perline=13" alt="Azure, AWS, Terraform, Kubernetes, Docker, GitHub Actions, Jenkins, Prometheus, Grafana, Python, Bash, Linux, Git"/>
+</p>
+<p align="center">Also: Helm · ArgoCD · Azure Application Insights · CloudWatch · Splunk · SQL</p>
+
+## 📂 Featured projects
+
+| Project | What it does |
+| :--- | :--- |
+| 🏏 [**Full Stack DevOps Project**](https://github.com/omjaju18/Full_Stack_Devops_Project) | Takes a voting app from commit to Kubernetes, with tests, security scans and monitoring<br/><sub>**GitHub Actions, Trivy, Helm, ArgoCD, Prometheus**</sub> |
+| 🏗️ [**AWS Infrastructure with Terraform**](https://github.com/omjaju18/AWS-Terraform-Project) | Four reusable modules with separate dev and prod configurations and locked remote state<br/><sub>**Terraform, VPC, EC2, S3, DynamoDB**</sub> |
+| 🔄 [**Jenkins to ArgoCD Pipeline**](https://github.com/omjaju18/Ultimate_CICD_Project) | Builds, checks and deploys a Java Spring Boot app to Kubernetes<br/><sub>**Jenkins, Maven, SonarQube, Docker, ArgoCD**</sub> |
+
+📝 **My study notes:** [SRE](https://github.com/omjaju18/SRE_Notes) · [Terraform](https://github.com/omjaju18/Terraform_Notes) · [Docker](https://github.com/omjaju18/My-Docker-Notes) · [GitHub Actions](https://github.com/omjaju18/GithubActions-Notes) · [GitOps](https://github.com/omjaju18/GitOps-Notes)
+
+## ✍️ From my blog
+
+- 🎤 [DevOps interview questions: what 78 interviews asked](https://store.omjaju.com/blog/78-devops-sre-interviews/)
+- 📄 [DevOps engineer resume guide: what to write, and in what order](https://omjaju.com/blog/devops-resume-guide/)
+- 🧭 [How I moved from a non-tech role to Site Reliability Engineer](https://omjaju.com/blog/non-tech-to-sre/)
+
+## 🤝 Let's connect
+
+- 🙋 **Need help with your resume, LinkedIn or interviews?** Start at [omjaju.com](https://omjaju.com/) or email [digitalwithommie@gmail.com](mailto:digitalwithommie@gmail.com)
+- 🧑‍💻 **Hiring for DevOps, SRE or platform roles?** Message me on [LinkedIn](https://www.linkedin.com/in/omjaju) or email [omjaju03@gmail.com](mailto:omjaju03@gmail.com)
